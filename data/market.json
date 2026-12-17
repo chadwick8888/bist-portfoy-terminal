@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:46:15.152407+00:00",
+  "updated": "2026-12-17T20:09:25.587505+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -12,7 +12,7 @@
         "day_change_percent": 1.650485436893212,
         "volume": 29925366.0,
         "market_cap": 39576600000.0,
-        "timestamp": "2026-12-17T15:47:16.930190+00:00"
+        "timestamp": "2026-12-17T20:09:36.464218+00:00"
       },
       "indicators": {
         "rsi14": 29.585798816568044,
@@ -2128,7 +2128,7 @@
         "day_change_percent": 0.41033434650454836,
         "volume": 6395420.0,
         "market_cap": null,
-        "timestamp": "2026-12-17T15:48:21.392959+00:00"
+        "timestamp": "2026-12-17T20:09:42.482451+00:00"
       },
       "indicators": {
         "rsi14": 30.729166666666472,
@@ -4243,7 +4243,7 @@
         "day_change_percent": 5.993265993265995,
         "volume": 36865680.0,
         "market_cap": 157085200000.0,
-        "timestamp": "2026-12-17T15:50:12.791680+00:00"
+        "timestamp": "2026-12-17T20:09:49.621809+00:00"
       },
       "indicators": {
         "rsi14": 47.02886247877759,
@@ -6357,9 +6357,9 @@
         "price": 11.49,
         "previous_close": 11.8,
         "day_change_percent": -2.627118644067805,
-        "volume": 1617172451.0,
+        "volume": 1617172450.0,
         "market_cap": 80430000000.0,
-        "timestamp": "2026-12-17T15:51:47.627599+00:00"
+        "timestamp": "2026-12-17T20:09:56.863724+00:00"
       },
       "indicators": {
         "rsi14": 62.869822485207095,
@@ -6370,8 +6370,8 @@
         "macd_signal": 1.0279070951066553,
         "macd_hist": 0.2749711467117675,
         "momentum20": 51.984126984127,
-        "volume": 1617172451.0,
-        "volume_vs_20d": 2.1440727481607524
+        "volume": 1617172450.0,
+        "volume_vs_20d": 2.144072746977069
       },
       "score": {
         "buy": 70.0,
@@ -8464,7 +8464,7 @@
           "high": 12.76,
           "low": 10.91,
           "close": 11.49,
-          "volume": 1617172451.0
+          "volume": 1617172450.0
         }
       ]
     }
