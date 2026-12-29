@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:59:15.141270+00:00",
+  "updated": "2026-12-29T04:34:24.342969+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -7,35 +7,43 @@
       "symbol": "CVKMD",
       "provider_symbol": "CVKMD",
       "quote": {
-        "price": 10.48,
-        "previous_close": 11.0,
-        "day_change_percent": -4.727272727272725,
-        "volume": 37157093.0,
+        "price": 11.0,
+        "previous_close": 11.05,
+        "day_change_percent": -0.4524886877828149,
+        "volume": 39740376.0,
         "market_cap": 39614400000.0,
-        "timestamp": "2026-12-28T22:59:25.990613+00:00"
+        "timestamp": "2026-12-29T04:34:31.018955+00:00"
       },
       "indicators": {
-        "rsi14": 40.58823529411765,
-        "sma20": 10.9735,
-        "sma50": 11.782,
-        "sma200": 13.9257205,
-        "macd": -0.44121679949571657,
-        "macd_signal": -0.4801376327319728,
-        "macd_hist": 0.038920833236256225,
-        "momentum20": -8.710801393728218,
-        "volume": 37157093.0,
-        "volume_vs_20d": 1.0542821081334475
+        "rsi14": 47.48953974895398,
+        "sma20": 11.0235,
+        "sma50": 11.818399999999999,
+        "sma200": 13.936047499999999,
+        "macd": -0.4608752355331962,
+        "macd_signal": -0.4898678410410368,
+        "macd_hist": 0.028992605507840608,
+        "momentum20": -7.1729957805907185,
+        "volume": 39740376.0,
+        "volume_vs_20d": 1.1478306362921455
       },
       "score": {
-        "buy": 35.0,
-        "hold": 70.0,
-        "sell": 65.0,
-        "decision": "SAT",
+        "buy": 37.0,
+        "hold": 74.0,
+        "sell": 63.0,
+        "decision": "BEKLE",
         "reasons": [
           "MACD histogram pozitif"
         ]
       },
       "history": [
+        {
+          "date": "2025-12-15",
+          "open": 8.2372,
+          "high": 8.4306,
+          "low": 7.8273,
+          "close": 8.4306,
+          "volume": 191113504.4525
+        },
         {
           "date": "2025-12-16",
           "open": 8.4538,
@@ -2107,14 +2115,6 @@
           "low": 10.85,
           "close": 11.0,
           "volume": 39740376.0
-        },
-        {
-          "date": "2026-12-28",
-          "open": 10.8,
-          "high": 10.95,
-          "low": 10.43,
-          "close": 10.48,
-          "volume": 37157093.0
         }
       ]
     },
@@ -2122,35 +2122,43 @@
       "symbol": "ASTOR",
       "provider_symbol": "ASTOR",
       "quote": {
-        "price": 140.3,
-        "previous_close": 127.6,
-        "day_change_percent": 9.952978056426343,
-        "volume": 30239423.0,
+        "price": 127.6,
+        "previous_close": 129.7,
+        "day_change_percent": -1.619121048573624,
+        "volume": 15940519.0,
         "market_cap": 140019400000.0,
-        "timestamp": "2026-12-28T22:59:29.669031+00:00"
+        "timestamp": "2026-12-29T04:34:34.336040+00:00"
       },
       "indicators": {
-        "rsi14": 40.93376764386537,
-        "sma20": 150.775,
-        "sma50": 154.782,
-        "sma200": 243.20675,
-        "macd": -7.723204786858048,
-        "macd_signal": -5.896382330337133,
-        "macd_hist": -1.8268224565209152,
-        "momentum20": -9.483870967741925,
-        "volume": 30239423.0,
-        "volume_vs_20d": 0.8201935850025305
+        "rsi14": 32.67326732673267,
+        "sma20": 151.51,
+        "sma50": 155.274,
+        "sma200": 243.48075,
+        "macd": -8.17018626302854,
+        "macd_signal": -5.439676716206904,
+        "macd_hist": -2.7305095468216365,
+        "momentum20": -20.69608452454942,
+        "volume": 15940519.0,
+        "volume_vs_20d": 0.3929908338414867
       },
       "score": {
-        "buy": 25.0,
-        "hold": 50.0,
-        "sell": 75.0,
+        "buy": 23.0,
+        "hold": 46.0,
+        "sell": 77.0,
         "decision": "SAT",
         "reasons": [
           "MACD histogram negatif"
         ]
       },
       "history": [
+        {
+          "date": "2025-12-15",
+          "open": 105.2,
+          "high": 114.7,
+          "low": 104.9,
+          "close": 111.5,
+          "volume": 80501554.0
+        },
         {
           "date": "2025-12-16",
           "open": 111.6,
@@ -4222,14 +4230,6 @@
           "low": 125.7,
           "close": 127.6,
           "volume": 15940519.0
-        },
-        {
-          "date": "2026-12-28",
-          "open": 126.5,
-          "high": 140.3,
-          "low": 124.0,
-          "close": 140.3,
-          "volume": 30239423.0
         }
       ]
     },
@@ -4237,36 +4237,45 @@
       "symbol": "KTLEV",
       "provider_symbol": "KTLEV",
       "quote": {
-        "price": 10.42,
-        "previous_close": 11.56,
-        "day_change_percent": -9.861591695501737,
-        "volume": 674821553.0,
+        "price": 11.56,
+        "previous_close": 11.55,
+        "day_change_percent": 0.08658008658009031,
+        "volume": 790408327.0,
         "market_cap": 72940000000.0,
-        "timestamp": "2026-12-28T22:59:32.904247+00:00"
+        "timestamp": "2026-12-29T04:34:37.276789+00:00"
       },
       "indicators": {
-        "rsi14": 42.7013422818792,
-        "sma20": 11.1985,
-        "sma50": 7.962999999999999,
-        "sma200": 29.474656500000002,
-        "macd": 0.5824132969668465,
-        "macd_signal": 0.800254638475147,
-        "macd_hist": -0.21784134150830048,
-        "momentum20": 41.00135317997293,
-        "volume": 674821553.0,
-        "volume_vs_20d": 1.0872320619130258
+        "rsi14": 52.10437710437711,
+        "sma20": 11.047,
+        "sma50": 7.8706000000000005,
+        "sma200": 29.506835000000002,
+        "macd": 0.6929039691220655,
+        "macd_signal": 0.8547149738522221,
+        "macd_hist": -0.16181100473015653,
+        "momentum20": 44.3196004993758,
+        "volume": 790408327.0,
+        "volume_vs_20d": 1.2712661074696234
       },
       "score": {
-        "buy": 40.0,
-        "hold": 80.0,
-        "sell": 60.0,
+        "buy": 51.0,
+        "hold": 98.0,
+        "sell": 49.0,
         "decision": "BEKLE",
         "reasons": [
+          "Fiyat SMA20 üzerinde",
           "Fiyat SMA50 üzerinde",
           "MACD histogram negatif"
         ]
       },
       "history": [
+        {
+          "date": "2025-12-15",
+          "open": 5.2785,
+          "high": 5.3436,
+          "low": 4.9355,
+          "close": 4.9769,
+          "volume": 148987742.0
+        },
         {
           "date": "2025-12-16",
           "open": 4.9798,
@@ -6338,14 +6347,6 @@
           "low": 11.31,
           "close": 11.56,
           "volume": 790408327.0
-        },
-        {
-          "date": "2026-12-28",
-          "open": 11.47,
-          "high": 11.6,
-          "low": 10.41,
-          "close": 10.42,
-          "volume": 674821553.0
         }
       ]
     }
