@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:30:21.321427+00:00",
+  "updated": "2026-12-30T22:20:10.565111+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -12,7 +12,7 @@
         "day_change_percent": 0.18382352941175295,
         "volume": 23245883.0,
         "market_cap": 41202000000.0,
-        "timestamp": "2026-12-30T16:31:50.199757+00:00"
+        "timestamp": "2026-12-30T22:20:14.390100+00:00"
       },
       "indicators": {
         "rsi14": 42.82982791586998,
@@ -2127,8 +2127,8 @@
         "previous_close": 141.9,
         "day_change_percent": 0.49330514446792595,
         "volume": 24465992.0,
-        "market_cap": null,
-        "timestamp": "2026-12-30T16:35:07.928129+00:00"
+        "market_cap": 142314800000.0,
+        "timestamp": "2026-12-30T22:20:17.035812+00:00"
       },
       "indicators": {
         "rsi14": 41.25144843568945,
@@ -4243,7 +4243,7 @@
         "day_change_percent": 9.999999999999986,
         "volume": 705644192.0,
         "market_cap": 79310000000.0,
-        "timestamp": "2026-12-30T16:35:33.143305+00:00"
+        "timestamp": "2026-12-30T22:20:19.430813+00:00"
       },
       "indicators": {
         "rsi14": 46.6286799620133,
