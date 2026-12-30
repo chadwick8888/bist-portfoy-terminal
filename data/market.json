@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:45:38.770208+00:00",
+  "updated": "2026-12-30T01:39:34.687565+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -7,29 +7,29 @@
       "symbol": "CVKMD",
       "provider_symbol": "CVKMD",
       "quote": {
-        "price": 10.88,
+        "price": 10.73,
         "previous_close": 10.48,
-        "day_change_percent": 3.8167938931297662,
+        "day_change_percent": 2.385496183206115,
         "volume": 26632192.0,
         "market_cap": 41126400000.0,
-        "timestamp": "2026-12-29T20:45:44.902516+00:00"
+        "timestamp": "2026-12-30T01:39:38.811971+00:00"
       },
       "indicators": {
-        "rsi14": 42.28571428571429,
-        "sma20": 10.932,
-        "sma50": 11.7676,
-        "sma200": 13.9176645,
-        "macd": -0.388877947335347,
-        "macd_signal": -0.4618856956526477,
-        "macd_hist": 0.07300774831730072,
-        "momentum20": -7.0879590093936855,
+        "rsi14": 40.58823529411765,
+        "sma20": 10.9245,
+        "sma50": 11.7646,
+        "sma200": 13.9169145,
+        "macd": -0.4008437593011589,
+        "macd_signal": -0.46427885804581004,
+        "macd_hist": 0.06343509874465114,
+        "momentum20": -8.36891545687447,
         "volume": 26632192.0,
         "volume_vs_20d": 0.7591774927035343
       },
       "score": {
-        "buy": 39.0,
-        "hold": 78.0,
-        "sell": 61.0,
+        "buy": 37.0,
+        "hold": 74.0,
+        "sell": 63.0,
         "decision": "BEKLE",
         "reasons": [
           "MACD histogram pozitif"
@@ -2113,7 +2113,7 @@
           "open": 10.55,
           "high": 10.95,
           "low": 10.5,
-          "close": 10.88,
+          "close": 10.73,
           "volume": 26632192.0
         }
       ]
@@ -2127,7 +2127,7 @@
         "day_change_percent": 1.1404133998574428,
         "volume": 56822105.0,
         "market_cap": 141616200000.0,
-        "timestamp": "2026-12-29T20:45:56.595235+00:00"
+        "timestamp": "2026-12-30T01:39:41.623721+00:00"
       },
       "indicators": {
         "rsi14": 39.08174692049271,
@@ -4242,7 +4242,7 @@
         "day_change_percent": -1.151631477927051,
         "volume": 639256280.0,
         "market_cap": 72100000000.0,
-        "timestamp": "2026-12-29T20:46:00.149781+00:00"
+        "timestamp": "2026-12-30T01:39:44.149539+00:00"
       },
       "indicators": {
         "rsi14": 35.82640812557712,
