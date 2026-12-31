@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:58:44.783409+00:00",
+  "updated": "2026-12-31T17:43:08.270933+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -7,29 +7,29 @@
       "symbol": "CVKMD",
       "provider_symbol": "CVKMD",
       "quote": {
-        "price": 11.19,
+        "price": 11.3,
         "previous_close": 10.9,
-        "day_change_percent": 2.6605504587155826,
-        "volume": 13519740.0,
-        "market_cap": 41202000000.0,
-        "timestamp": "2026-12-31T09:59:01.065024+00:00"
+        "day_change_percent": 3.669724770642202,
+        "volume": 31349402.0,
+        "market_cap": 42714000000.0,
+        "timestamp": "2026-12-31T17:43:34.338114+00:00"
       },
       "indicators": {
-        "rsi14": 45.53734061930783,
-        "sma20": 10.8565,
-        "sma50": 11.7314,
-        "sma200": 13.906567,
-        "macd": -0.2779655875893994,
-        "macd_signal": -0.4058951027384297,
-        "macd_hist": 0.12792951514903034,
-        "momentum20": -4.927782497875954,
-        "volume": 13519740.0,
-        "volume_vs_20d": 0.3959034079247658
+        "rsi14": 46.607142857142875,
+        "sma20": 10.862,
+        "sma50": 11.733600000000001,
+        "sma200": 13.907117000000001,
+        "macd": -0.2691906588144697,
+        "macd_signal": -0.40414011698344376,
+        "macd_hist": 0.13494945816897408,
+        "momentum20": -3.9932030586236067,
+        "volume": 31349402.0,
+        "volume_vs_20d": 0.8946601534050946
       },
       "score": {
-        "buy": 51.0,
-        "hold": 98.0,
-        "sell": 49.0,
+        "buy": 53.0,
+        "hold": 94.0,
+        "sell": 47.0,
         "decision": "BEKLE",
         "reasons": [
           "Fiyat SMA20 üzerinde",
@@ -2112,10 +2112,10 @@
         {
           "date": "2026-12-31",
           "open": 11.04,
-          "high": 11.34,
+          "high": 11.39,
           "low": 11.03,
-          "close": 11.19,
-          "volume": 13519740.0
+          "close": 11.3,
+          "volume": 31349402.0
         }
       ]
     },
@@ -2123,32 +2123,33 @@
       "symbol": "ASTOR",
       "provider_symbol": "ASTOR",
       "quote": {
-        "price": 138.7,
+        "price": 151.0,
         "previous_close": 142.6,
-        "day_change_percent": -2.7349228611500798,
-        "volume": 16253311.0,
-        "market_cap": 142314800000.0,
-        "timestamp": "2026-12-31T09:59:04.107192+00:00"
+        "day_change_percent": 5.890603085554003,
+        "volume": 71338068.0,
+        "market_cap": 150698000000.0,
+        "timestamp": "2026-12-31T17:45:44.978152+00:00"
       },
       "indicators": {
-        "rsi14": 40.54669703872436,
-        "sma20": 147.73,
-        "sma50": 153.584,
-        "sma200": 242.38575,
-        "macd": -6.357795121047985,
-        "macd_signal": -6.258908004691153,
-        "macd_hist": -0.09888711635683212,
-        "momentum20": -13.095238095238104,
-        "volume": 16253311.0,
-        "volume_vs_20d": 0.4587414020585046
+        "rsi14": 47.67063921993499,
+        "sma20": 148.345,
+        "sma50": 153.83,
+        "sma200": 242.44725,
+        "macd": -5.376598539851415,
+        "macd_signal": -6.062668688451839,
+        "macd_hist": 0.6860701486004244,
+        "momentum20": -5.3884711779448535,
+        "volume": 71338068.0,
+        "volume_vs_20d": 1.868248576754556
       },
       "score": {
-        "buy": 23.0,
-        "hold": 46.0,
-        "sell": 77.0,
-        "decision": "SAT",
+        "buy": 48.0,
+        "hold": 96.0,
+        "sell": 52.0,
+        "decision": "BEKLE",
         "reasons": [
-          "MACD histogram negatif"
+          "Fiyat SMA20 üzerinde",
+          "MACD histogram pozitif"
         ]
       },
       "history": [
@@ -4227,10 +4228,10 @@
         {
           "date": "2026-12-31",
           "open": 143.8,
-          "high": 145.6,
-          "low": 138.4,
-          "close": 138.7,
-          "volume": 16253311.0
+          "high": 152.8,
+          "low": 134.7,
+          "close": 151.0,
+          "volume": 71338068.0
         }
       ]
     },
@@ -4238,29 +4239,29 @@
       "symbol": "KTLEV",
       "provider_symbol": "KTLEV",
       "quote": {
-        "price": 11.68,
+        "price": 11.62,
         "previous_close": 11.33,
-        "day_change_percent": 3.0891438658428916,
-        "volume": 367316421.0,
-        "market_cap": 79310000000.0,
-        "timestamp": "2026-12-31T09:59:06.733692+00:00"
+        "day_change_percent": 2.559576345984116,
+        "volume": 883935778.0,
+        "market_cap": 81340000000.0,
+        "timestamp": "2026-12-31T17:46:42.351248+00:00"
       },
       "indicators": {
-        "rsi14": 41.94214876033057,
-        "sma20": 11.5845,
-        "sma50": 8.309,
-        "sma200": 29.400569,
-        "macd": 0.4953151034895491,
-        "macd_signal": 0.6463169737972034,
-        "macd_hist": -0.15100187030765433,
-        "momentum20": 27.650273224043698,
-        "volume": 367316421.0,
-        "volume_vs_20d": 0.588538331342536
+        "rsi14": 41.58004158004158,
+        "sma20": 11.5815,
+        "sma50": 8.3078,
+        "sma200": 29.400268999999998,
+        "macd": 0.490528778703224,
+        "macd_signal": 0.6453597088399384,
+        "macd_hist": -0.15483093013671445,
+        "momentum20": 26.994535519125673,
+        "volume": 883935778.0,
+        "volume_vs_20d": 1.360011333360875
       },
       "score": {
-        "buy": 53.0,
-        "hold": 94.0,
-        "sell": 47.0,
+        "buy": 51.0,
+        "hold": 98.0,
+        "sell": 49.0,
         "decision": "BEKLE",
         "reasons": [
           "Fiyat SMA20 üzerinde",
@@ -6344,10 +6345,10 @@
         {
           "date": "2026-12-31",
           "open": 11.54,
-          "high": 11.78,
+          "high": 12.06,
           "low": 11.29,
-          "close": 11.68,
-          "volume": 367316421.0
+          "close": 11.62,
+          "volume": 883935778.0
         }
       ]
     }
