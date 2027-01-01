@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:25:17.784078+00:00",
+  "updated": "2027-01-01T11:34:27.829055+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -12,7 +12,7 @@
         "day_change_percent": 3.669724770642202,
         "volume": 31349402.0,
         "market_cap": 42714000000.0,
-        "timestamp": "2027-01-01T03:25:38.550516+00:00"
+        "timestamp": "2027-01-01T11:34:31.952062+00:00"
       },
       "indicators": {
         "rsi14": 46.607142857142875,
@@ -2123,32 +2123,33 @@
       "symbol": "ASTOR",
       "provider_symbol": "ASTOR",
       "quote": {
-        "price": 135.7,
+        "price": 151.0,
         "previous_close": 142.6,
-        "day_change_percent": -4.838709677419361,
+        "day_change_percent": 5.890603085554003,
         "volume": 71338068.0,
         "market_cap": 150698000000.0,
-        "timestamp": "2027-01-01T03:25:41.054540+00:00"
+        "timestamp": "2027-01-01T11:34:36.064807+00:00"
       },
       "indicators": {
-        "rsi14": 39.207048458149764,
-        "sma20": 147.57999999999998,
-        "sma50": 153.524,
-        "sma200": 242.37075000000002,
-        "macd": -6.597111360364238,
-        "macd_signal": -6.3067712525544035,
-        "macd_hist": -0.29034010780983444,
-        "momentum20": -14.974937343358397,
+        "rsi14": 47.67063921993499,
+        "sma20": 148.345,
+        "sma50": 153.83,
+        "sma200": 242.44725,
+        "macd": -5.376598539851415,
+        "macd_signal": -6.062668688451839,
+        "macd_hist": 0.6860701486004244,
+        "momentum20": -5.3884711779448535,
         "volume": 71338068.0,
         "volume_vs_20d": 1.868248576754556
       },
       "score": {
-        "buy": 21.0,
-        "hold": 42.0,
-        "sell": 79.0,
-        "decision": "SAT",
+        "buy": 48.0,
+        "hold": 96.0,
+        "sell": 52.0,
+        "decision": "BEKLE",
         "reasons": [
-          "MACD histogram negatif"
+          "Fiyat SMA20 üzerinde",
+          "MACD histogram pozitif"
         ]
       },
       "history": [
@@ -4229,7 +4230,7 @@
           "open": 143.8,
           "high": 152.8,
           "low": 134.7,
-          "close": 135.7,
+          "close": 151.0,
           "volume": 71338068.0
         }
       ]
@@ -4243,7 +4244,7 @@
         "day_change_percent": 2.559576345984116,
         "volume": 883935778.0,
         "market_cap": 81340000000.0,
-        "timestamp": "2027-01-01T03:25:43.171950+00:00"
+        "timestamp": "2027-01-01T11:34:38.378157+00:00"
       },
       "indicators": {
         "rsi14": 41.58004158004158,
