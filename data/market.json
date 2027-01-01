@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:51:24.649404+00:00",
+  "updated": "2027-01-01T03:25:17.784078+00:00",
   "source": "borsapy / TradingView-İş Yatırım kaynakları",
   "delay_note": "BIST verisi sağlayıcıya göre gecikmeli olabilir.",
   "stocks": {
@@ -7,29 +7,29 @@
       "symbol": "CVKMD",
       "provider_symbol": "CVKMD",
       "quote": {
-        "price": 11.2,
+        "price": 11.3,
         "previous_close": 10.9,
-        "day_change_percent": 2.752293577981635,
+        "day_change_percent": 3.669724770642202,
         "volume": 31349402.0,
         "market_cap": 42714000000.0,
-        "timestamp": "2026-12-31T22:51:30.936093+00:00"
+        "timestamp": "2027-01-01T03:25:38.550516+00:00"
       },
       "indicators": {
-        "rsi14": 45.63636363636363,
-        "sma20": 10.857000000000001,
-        "sma50": 11.7316,
-        "sma200": 13.906617,
-        "macd": -0.27716786679167704,
-        "macd_signal": -0.40573555857888527,
-        "macd_hist": 0.12856769178720823,
-        "momentum20": -4.842820730671205,
+        "rsi14": 46.607142857142875,
+        "sma20": 10.862,
+        "sma50": 11.733600000000001,
+        "sma200": 13.907117000000001,
+        "macd": -0.2691906588144697,
+        "macd_signal": -0.40414011698344376,
+        "macd_hist": 0.13494945816897408,
+        "momentum20": -3.9932030586236067,
         "volume": 31349402.0,
         "volume_vs_20d": 0.8946601534050946
       },
       "score": {
-        "buy": 51.0,
-        "hold": 98.0,
-        "sell": 49.0,
+        "buy": 53.0,
+        "hold": 94.0,
+        "sell": 47.0,
         "decision": "BEKLE",
         "reasons": [
           "Fiyat SMA20 üzerinde",
@@ -2114,7 +2114,7 @@
           "open": 11.04,
           "high": 11.39,
           "low": 11.03,
-          "close": 11.2,
+          "close": 11.3,
           "volume": 31349402.0
         }
       ]
@@ -2123,33 +2123,32 @@
       "symbol": "ASTOR",
       "provider_symbol": "ASTOR",
       "quote": {
-        "price": 151.0,
+        "price": 135.7,
         "previous_close": 142.6,
-        "day_change_percent": 5.890603085554003,
+        "day_change_percent": -4.838709677419361,
         "volume": 71338068.0,
         "market_cap": 150698000000.0,
-        "timestamp": "2026-12-31T22:51:34.156249+00:00"
+        "timestamp": "2027-01-01T03:25:41.054540+00:00"
       },
       "indicators": {
-        "rsi14": 47.67063921993499,
-        "sma20": 148.345,
-        "sma50": 153.83,
-        "sma200": 242.44725,
-        "macd": -5.376598539851415,
-        "macd_signal": -6.062668688451839,
-        "macd_hist": 0.6860701486004244,
-        "momentum20": -5.3884711779448535,
+        "rsi14": 39.207048458149764,
+        "sma20": 147.57999999999998,
+        "sma50": 153.524,
+        "sma200": 242.37075000000002,
+        "macd": -6.597111360364238,
+        "macd_signal": -6.3067712525544035,
+        "macd_hist": -0.29034010780983444,
+        "momentum20": -14.974937343358397,
         "volume": 71338068.0,
         "volume_vs_20d": 1.868248576754556
       },
       "score": {
-        "buy": 48.0,
-        "hold": 96.0,
-        "sell": 52.0,
-        "decision": "BEKLE",
+        "buy": 21.0,
+        "hold": 42.0,
+        "sell": 79.0,
+        "decision": "SAT",
         "reasons": [
-          "Fiyat SMA20 üzerinde",
-          "MACD histogram pozitif"
+          "MACD histogram negatif"
         ]
       },
       "history": [
@@ -4230,7 +4229,7 @@
           "open": 143.8,
           "high": 152.8,
           "low": 134.7,
-          "close": 151.0,
+          "close": 135.7,
           "volume": 71338068.0
         }
       ]
@@ -4244,7 +4243,7 @@
         "day_change_percent": 2.559576345984116,
         "volume": 883935778.0,
         "market_cap": 81340000000.0,
-        "timestamp": "2026-12-31T22:51:37.437222+00:00"
+        "timestamp": "2027-01-01T03:25:43.171950+00:00"
       },
       "indicators": {
         "rsi14": 41.58004158004158,
